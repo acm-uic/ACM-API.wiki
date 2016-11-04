@@ -1,8 +1,8 @@
 #User Routes
 
-##`GET /api/user/{uin}`
+###`GET /api/user/{uin}`
 
-###Success
+####Success
 **response:**
 ```
 {
@@ -13,7 +13,7 @@
 }
 ```
 
-###Failure: 404
+####Failure: 404
 **response:**
 ```
 {
@@ -22,7 +22,7 @@
 ```
 
 
-###Failure: 500
+####Failure: 500
 **response:**
 ```
 {
