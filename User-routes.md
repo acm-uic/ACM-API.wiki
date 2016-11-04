@@ -21,3 +21,12 @@
   "error": "UIN not found"
 }
 ```
+
+
+###Failure: 500
+**response:**
+```
+{
+  "error": "Internal Server Error"
+}
+```
