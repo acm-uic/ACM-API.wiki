@@ -20,6 +20,7 @@
 
 **route:**
 `POST /api/events/signin`
+
 **request:**
 ```
 {
