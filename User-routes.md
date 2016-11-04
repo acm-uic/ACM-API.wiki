@@ -1,7 +1,6 @@
 #User Routes
 
-**route:**
-`GET /api/user/{uin}`
+##**route:** `GET /api/user/{uin}`
 
 ###Success
 **response:**
