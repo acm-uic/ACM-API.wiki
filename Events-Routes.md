@@ -2,6 +2,7 @@
 
 **route:**
 `GET /api/events`
+
 **response:**
 ```
 {
@@ -26,6 +27,7 @@
   "event": "SIGSysAdmin"
 }
 ```
+
 **response:**
 ```
 {
