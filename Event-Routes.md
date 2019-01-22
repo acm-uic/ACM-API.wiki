@@ -1,4 +1,4 @@
-#Event Routes
+# Event Routes
 
 **route:**
 `GET /api/events`
